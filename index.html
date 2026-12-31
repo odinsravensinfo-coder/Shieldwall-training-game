@@ -138,7 +138,67 @@ body.drill #orders{display:none}
 .zoom-ctl #zoom-reset{min-width:46px;border-left:1px solid #6d5a42;border-right:1px solid #6d5a42;font-size:11px}
 
 .stance-tag{display:inline-block;margin-left:6px;padding:1px 5px;border:1px solid #c9a45a;border-radius:3px;font-size:9px;letter-spacing:.04em;color:#f0d48a;vertical-align:middle;white-space:nowrap}.stance-tag[hidden]{display:none}.stam-low{color:#e0a23a!important}.stam-crit{color:#d4543c!important}
-</style>
+
+    /* Rules & Guidance Source Credits */
+    #rules .rules-credits {
+      padding: 10px 14px 12px;
+      border-top: 1px solid rgba(212, 175, 55, 0.25);
+      background: rgba(12, 10, 7, 0.88);
+      font-size: 12px;
+      line-height: 1.45;
+      color: #d7ccb2;
+      flex-shrink: 0;
+    }
+    #rules .rules-credits h3 {
+      margin: 0 0 4px;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #e6c675;
+    }
+    #rules .rules-credits ul {
+      margin: 0;
+      padding-left: 16px;
+    }
+    #rules .rules-credits li {
+      margin: 2px 0;
+    }
+    #rules .rules-credits a,
+    #source-credit-bar a {
+      color: #f0d07a;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    #rules .rules-credits a:hover,
+    #source-credit-bar a:hover {
+      color: #fff2c2;
+    }
+    #source-credit-bar {
+      position: fixed;
+      right: 10px;
+      bottom: 6px;
+      z-index: 15;
+      padding: 3px 8px;
+      border-radius: 4px;
+      background: rgba(14, 12, 9, 0.72);
+      border: 1px solid rgba(212, 175, 55, 0.22);
+      font-size: 11px;
+      color: #cfc3a6;
+      pointer-events: auto;
+      backdrop-filter: blur(2px);
+    }
+    @media (max-width: 720px) {
+      #source-credit-bar {
+        position: static;
+        display: block;
+        text-align: center;
+        margin: 4px auto 6px;
+        width: fit-content;
+        max-width: 94%;
+      }
+    }
+
+  </style>
   </head>
   <body>
     <div id="app">
@@ -303,7 +363,17 @@ body.drill #orders{display:none}
           <button id="tab-quiz" type="button">Core Rules Check (15 Qs)</button>
         </div>
         <div class="rbody" id="rules-body"></div>
+        <footer class="rules-credits" id="rules-credits" aria-label="Rules and guidance credits">
+          <h3>Rules &amp; Guidance Credits</h3>
+          <ul data-credits="societies">
+            <li><a href="https://share.google/0hkUWDr419ComKr6U" target="_blank" rel="noopener noreferrer">The Vikings - Re-enactment Society</a> — original source of these combat rules, target zones, and safety guidance.</li>
+          </ul>
+        </footer>
       </aside>
+
+      <div id="source-credit-bar" aria-label="Rules source credit">
+        Rules &amp; guidance: <a href="https://share.google/0hkUWDr419ComKr6U" target="_blank" rel="noopener noreferrer">The Vikings - Re-enactment Society</a>
+      </div>
 
       <div id="end-overlay" class="end-overlay" hidden>
         <div class="end-banner" role="dialog" aria-modal="true" aria-labelledby="end-title">
